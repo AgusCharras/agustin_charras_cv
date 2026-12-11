@@ -3,107 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agustín Charras - CV</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Agustín Charras — Desarrollador de Software</title>
+    <meta name="description" content="CV de Agustín Charras: Técnico Superior en Desarrollo de Software y estudiante de Ingeniería en Sistemas de Información (UTN). Córdoba, Argentina.">
+    <meta property="og:title" content="Agustín Charras — Desarrollador de Software">
+    <meta property="og:description" content="Técnico Superior en Desarrollo de Software · Estudiante de Ingeniería en Sistemas (UTN)">
+    <meta property="og:image" content="foto-termica.webp">
+    <meta name="theme-color" content="#080908">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css">
+    <link rel="preload" as="image" href="foto-termica.webp" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header class="hero">
-        <div class="overlay">
-            <h1>Agustín Charras</h1>
-            <h2>Técnico en Desarrollo Web</h2>
-            <p class="tagline">Estudiante de Ingeniería en Sistemas</p>
+    <div class="aura" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+    <div class="grano" aria-hidden="true"></div>
+
+    <nav class="nav">
+        <a href="#inicio" class="logo">A<span>C</span></a>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="inicio">
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div class="hero-texto">
+            <p class="eyebrow"><span class="punto"></span> Disponible para trabajar · Córdoba, AR</p>
+            <h1>
+                <span class="sans">Agustín</span>
+                <span class="brush">Charras</span>
+            </h1>
+            <p class="rol">Técnico Superior en Desarrollo de Software<br>Estudiante de Ingeniería en Sistemas · UTN</p>
+            <div class="hero-botones">
+                <a href="#contacto" class="btn btn-primario">Hablemos</a>
+                <a href="CV-Charras-Claudio-Agustin.pdf" download class="btn btn-secundario">Descargar CV ↓</a>
+            </div>
         </div>
+
+        <figure class="card-foto" data-tilt>
+            <div class="card-media">
+                <img class="foto-real" src="foto.webp" alt="" width="800" height="1000" aria-hidden="true">
+                <img class="foto-termica" src="foto-termica.webp" alt="Retrato de Agustín Charras" width="800" height="1000" fetchpriority="high">
+                <div class="card-overlay" aria-hidden="true">
+                    <span class="sans">Web&amp;</span><span class="brush">Dev</span>
+                </div>
+            </div>
+            <figcaption>
+                <strong>Agustín Charras × UTN</strong>
+                <span>Python · Django</span>
+            </figcaption>
+        </figure>
     </header>
 
-    <section class="intro">
-        <div class="intro-text">
-            <h3>Sobre mí</h3>
-            <p>
-                Técnico en Desarrollo Web y estudiante de Ingeniería en Sistemas de Información. Cuento con experiencia en atención al cliente, soporte técnico y análisis de procesos. Soy responsable, adaptable y con facilidad para aprender nuevas tareas. Actualmente busco oportunidades laborales que me permitan continuar con mis estudios y aportar mis conocimientos en distintas áreas.
+    <!-- MARQUESINA -->
+    <div class="marquesina" aria-hidden="true">
+        <div class="marquesina-pista">
+            <span>Python</span><span class="brush">Django</span><span>HTML</span><span>CSS</span><span class="brush">GitHub</span><span>Testing</span><span>Bases de datos</span><span class="brush">Soporte</span>
+            <span>Python</span><span class="brush">Django</span><span>HTML</span><span>CSS</span><span class="brush">GitHub</span><span>Testing</span><span>Bases de datos</span><span class="brush">Soporte</span>
+        </div>
+    </div>
+
+    <main>
+        <!-- SOBRE MÍ -->
+        <section class="seccion" id="sobre-mi">
+            <p class="etiqueta revelar">01 — Sobre mí</p>
+            <p class="declaracion revelar">
+                Desarrollo web con <em>Python y Django</em>, y experiencia en soporte técnico,
+                atención al cliente y análisis de procesos. Responsable, adaptable y con
+                facilidad para aprender. Busco oportunidades que me permitan seguir
+                estudiando y <em>aportar</em> en distintas áreas.
             </p>
-        </div>
-        <div class="intro-photo">
-            <img src="agustincharras.jpg" alt="Foto de perfil">
-            <p class="edad"><strong>23 años</strong></p>
-            <p class="localidad"><strong>Córdoba, Argentina</strong></p>
-        </div>
-    </section>
+        </section>
 
-    <section class="skills">
-        <h3>Habilidades y Tecnologías</h3>
-            <div class="habilidades">
-                <p>
-                    Soy Técnico Superior en Desarrollo de Software con experiencia en desarrollo web, testing de software y atención al cliente.
-Durante mi formación adquirí conocimientos en Python, HTML, CSS, GitHub, bases de datos y desarrollo web con Django.
-Mi proyecto final consistió en un sitio web desarrollado con Django, donde realicé el relevamiento de requerimientos con un cliente, el análisis y diseño del sistema, el modelado de la base de datos y el desarrollo completo de la plataforma.
+        <!-- HABILIDADES -->
+        <section class="seccion" id="habilidades">
+            <p class="etiqueta revelar">02 — Habilidades y tecnologías</p>
 
-Además, tengo experiencia temporal en testing de software, donde evalué el cumplimiento de requerimientos y elaboré instructivos de uso para los usuarios finales.
-También he trabajado en atención al público, gestión de stock y administración de redes sociales, sumando habilidades de comunicación y organización.
-                </p>
+            <div class="habilidades-grid">
+                <article class="bloque revelar">
+                    <h3>Desarrollo</h3>
+                    <p>Durante mi formación trabajé con Python, HTML, CSS, GitHub, bases de datos y desarrollo web con Django.</p>
+                </article>
+                <article class="bloque revelar">
+                    <h3>Proyecto final</h3>
+                    <p>Sitio web en Django: relevamiento de requerimientos con un cliente real, análisis y diseño del sistema, modelado de la base de datos y desarrollo completo de la plataforma.</p>
+                </article>
+                <article class="bloque revelar">
+                    <h3>Testing</h3>
+                    <p>Experiencia temporal evaluando el cumplimiento de requerimientos y elaborando instructivos de uso para los usuarios finales.</p>
+                </article>
+                <article class="bloque revelar">
+                    <h3>Atención y gestión</h3>
+                    <p>Atención al público, gestión de stock y administración de redes sociales: comunicación y organización.</p>
+                </article>
             </div>
-            <div class="tech-icons">
-                <div class="contenedor-icons">
-                    <i class="devicon-html5-plain" title="HTML5"></i>
-                    <p>HTML</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-css3-plain" title="CSS3"></i>
-                    <p>CSS</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-python-plain" title="Python"></i>
-                    <p>Python</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-github-plain" title="GitHub"></i>
-                    <p>GitHub</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-photoshop-plain" title="Photoshop"></i>
-                    <p>Photoshop</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-google-plain" title="Google Workspace"></i>
-                    <p>Workspace</p>
-                </div>
-                <div class="contenedor-icons">
-                    <i class="devicon-windows8-original" title="Microsoft Office"></i>
-                    <p>Office</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <section class="education">
-        <h3>Formación Académica</h3>
-        <div class="grid-estudios">
-            <div class="estudio">
-                <h4>Bachiller en Economía y Administración</h4>
-                <p>Tránsito de María | 2014 - 2019</p>
-            </div>
-            <div class="estudio">
-                <h4>Técnico Superior en Desarrollo de Software</h4>
-                <p>Instituto Carena | 2021 - 2024</p>
-            </div>
-            <div class="estudio">
-                <h4>Ingeniería en Sistemas de Información</h4>
-                <p>Universidad Tecnológica Nacional | 2025 - en curso</p>
-            </div>
-        </div>
-    </section>
+            <ul class="tech-grid revelar">
+                <li><i class="devicon-python-plain"></i><span>Python</span></li>
+                <li><i class="devicon-django-plain"></i><span>Django</span></li>
+                <li><i class="devicon-html5-plain"></i><span>HTML</span></li>
+                <li><i class="devicon-css3-plain"></i><span>CSS</span></li>
+                <li><i class="devicon-github-original"></i><span>GitHub</span></li>
+                <li><i class="devicon-photoshop-plain"></i><span>Photoshop</span></li>
+                <li><i class="devicon-google-plain"></i><span>Workspace</span></li>
+                <li><i class="devicon-windows8-original"></i><span>Office</span></li>
+            </ul>
+        </section>
 
-    <section class="contacto">
-        <h3>Contacto</h3>
-        <p>Email: agusccharras@gmail.com</p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/claudio-agustin-charras/">linkedin.com/in/claudio-agustin-charras/</a></p>
-        <a href="CV-Charras-Claudio-Agustin.pdf" download="CV-Charras-Claudio-Agustin.pdf" class="btn-cv">
-            📄 Descargar CV
-        </a>
-    </section>
+        <!-- FORMACIÓN -->
+        <section class="seccion" id="formacion">
+            <p class="etiqueta revelar">03 — Formación académica</p>
+            <div class="estudios">
+                <article class="estudio revelar">
+                    <span class="anio">2025 — en curso</span>
+                    <h3>Ingeniería en Sistemas de Información</h3>
+                    <p>Universidad Tecnológica Nacional</p>
+                </article>
+                <article class="estudio revelar">
+                    <span class="anio">2021 — 2024</span>
+                    <h3>Técnico Superior en Desarrollo de Software</h3>
+                    <p>Instituto Carena</p>
+                </article>
+                <article class="estudio revelar">
+                    <span class="anio">2014 — 2019</span>
+                    <h3>Bachiller en Economía y Administración</h3>
+                    <p>Tránsito de María</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="seccion contacto" id="contacto">
+            <p class="etiqueta revelar">04 — Contacto</p>
+            <h2 class="revelar"><span class="sans">Hablemos</span> <span class="brush">ya</span></h2>
+            <div class="contacto-links revelar">
+                <a href="mailto:agusccharras@gmail.com" class="link-grande">agusccharras@gmail.com <span>↗</span></a>
+                <a href="https://www.linkedin.com/in/claudio-agustin-charras/" target="_blank" rel="noopener" class="link-grande">LinkedIn <span>↗</span></a>
+                <a href="CV-Charras-Claudio-Agustin.pdf" download class="btn btn-primario">📄 Descargar CV</a>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>&copy; 2025 Agustín Charras</p>
+        <p>© <span id="anio"></span> Agustín Charras</p>
+        <a href="#inicio">Volver arriba ↑</a>
     </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
