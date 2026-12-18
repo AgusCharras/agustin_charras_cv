@@ -32,7 +32,7 @@ const PROYECTOS = [
     },
     {
         titulo: "CV web",
-        descripcion: "Este sitio: CV personal con diseño propio, foto con filtro de color, fondo de degradés animados y aparición de secciones al hacer scroll. Optimizado para celular.",
+        descripcion: "Este sitio: CV y portfolio personal con diseño propio, fondo de degradés animados y aparición de secciones al hacer scroll. Optimizado para celular.",
         tecnologias: ["HTML", "CSS", "JavaScript"],
         web: "",
         repo: "https://github.com/AgusCharras/agustin_charras_cv",

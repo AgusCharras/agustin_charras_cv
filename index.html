@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agustín Charras — Desarrollador de Software</title>
-    <meta name="description" content="CV de Agustín Charras: Técnico Superior en Desarrollo de Software y estudiante de Ingeniería en Sistemas de Información (UTN). Córdoba, Argentina.">
-    <meta property="og:title" content="Agustín Charras — Desarrollador de Software">
-    <meta property="og:description" content="Técnico Superior en Desarrollo de Software · Estudiante de Ingeniería en Sistemas (UTN)">
-    <meta property="og:image" content="foto-termica.webp">
+    <title>Agustín Charras — Análisis funcional y desarrollo de software</title>
+    <meta name="description" content="Claudio Agustín Charras: Técnico Superior en Desarrollo de Software y estudiante de Ingeniería en Sistemas de Información (UTN). Relevamiento de requerimientos, casos de uso, UML y desarrollo web con Python y Django.">
+    <meta property="og:title" content="Agustín Charras — Análisis funcional y desarrollo de software">
+    <meta property="og:description" content="Técnico Superior en Desarrollo de Software · Estudiante de Ingeniería en Sistemas de Información (UTN)">
+    <meta property="og:image" content="foto.webp">
     <meta name="theme-color" content="#080908">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/devicon.min.css">
-    <link rel="preload" as="image" href="foto-termica.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="foto.webp" fetchpriority="high">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,6 +25,7 @@
         <a href="#inicio" class="logo">A<span>C</span></a>
         <ul>
             <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#formacion">Formación</a></li>
             <li><a href="#laboratorio">Laboratorio</a></li>
@@ -37,29 +38,25 @@
         <div class="hero-glow" aria-hidden="true"></div>
 
         <div class="hero-texto">
-            <p class="eyebrow"><span class="punto"></span> Disponible para trabajar · Córdoba, AR</p>
+            <p class="eyebrow"><span class="punto"></span> Abierto a oportunidades en análisis funcional y desarrollo</p>
             <h1>
                 <span class="sans">Agustín</span>
                 <span class="brush">Charras</span>
             </h1>
-            <p class="rol">Técnico Superior en Desarrollo de Software<br>Estudiante de Ingeniería en Sistemas · UTN</p>
+            <p class="rol">Técnico Superior en Desarrollo de Software<br>Estudiante de Ingeniería en Sistemas de Información · UTN</p>
             <div class="hero-botones">
-                <a href="#contacto" class="btn btn-primario">Hablemos</a>
+                <a href="#contacto" class="btn btn-primario">Contactame</a>
                 <a href="CV-Charras-Claudio-Agustin.pdf" download class="btn btn-secundario">Descargar CV ↓</a>
             </div>
         </div>
 
         <figure class="card-foto" data-tilt>
             <div class="card-media">
-                <img class="foto-real" src="foto.webp" alt="" width="800" height="1000" aria-hidden="true">
-                <img class="foto-termica" src="foto-termica.webp" alt="Retrato de Agustín Charras" width="800" height="1000" fetchpriority="high">
-                <div class="card-overlay" aria-hidden="true">
-                    <span class="sans">Web&amp;</span><span class="brush">Dev</span>
-                </div>
+                <img class="foto-real" src="foto.webp" alt="Retrato de Claudio Agustín Charras" width="720" height="900" fetchpriority="high">
             </div>
             <figcaption>
-                <strong>Agustín Charras × UTN</strong>
-                <span>Python · Django</span>
+                <strong>Claudio Agustín Charras</strong>
+                <span>Análisis funcional · Python · Django</span>
             </figcaption>
         </figure>
     </header>
@@ -67,8 +64,8 @@
     <!-- MARQUESINA -->
     <div class="marquesina" aria-hidden="true">
         <div class="marquesina-pista">
-            <span>Python</span><span class="brush">Django</span><span>HTML</span><span>CSS</span><span class="brush">GitHub</span><span>Testing</span><span>Bases de datos</span><span class="brush">Soporte</span>
-            <span>Python</span><span class="brush">Django</span><span>HTML</span><span>CSS</span><span class="brush">GitHub</span><span>Testing</span><span>Bases de datos</span><span class="brush">Soporte</span>
+            <span>Relevamiento de requerimientos</span><span class="brush">Casos de uso</span><span>UML</span><span>Procesos de negocio</span><span class="brush">Python</span><span>Django</span><span>PostgreSQL</span><span class="brush">Git</span>
+            <span>Relevamiento de requerimientos</span><span class="brush">Casos de uso</span><span>UML</span><span>Procesos de negocio</span><span class="brush">Python</span><span>Django</span><span>PostgreSQL</span><span class="brush">Git</span>
         </div>
     </div>
 
@@ -77,66 +74,135 @@
         <section class="seccion" id="sobre-mi">
             <p class="etiqueta revelar">01 — Sobre mí</p>
             <p class="declaracion revelar">
-                Desarrollo web con <em>Python y Django</em>, y experiencia en soporte técnico,
-                atención al cliente y análisis de procesos. Responsable, adaptable y con
-                facilidad para aprender. Busco oportunidades que me permitan seguir
-                estudiando y <em>aportar</em> en distintas áreas.
+                Técnico Superior en Desarrollo de Software y estudiante de Ingeniería en Sistemas
+                de Información (UTN), finalizando segundo año. Tengo formación en
+                <em>relevamiento de requerimientos</em>, casos de uso y diagramas de clases,
+                y desarrollo aplicaciones web con <em>Python y Django</em>.
             </p>
+            <p class="declaracion-sub revelar">
+                Hoy trabajo en soporte técnico en Konecta y busco sumarme a un equipo de análisis
+                funcional o desarrollo, aportando mi experiencia en el trato con usuarios.
+            </p>
+        </section>
+
+        <!-- EXPERIENCIA -->
+        <section class="seccion" id="experiencia">
+            <p class="etiqueta revelar">02 — Experiencia</p>
+            <ol class="experiencia">
+                <li class="exp revelar">
+                    <div class="exp-fecha">Ago 2025 — Actualidad</div>
+                    <div class="exp-cuerpo">
+                        <h3>Asesor de Soporte Técnico <span>· Konecta</span></h3>
+                        <p class="exp-contexto">Atención al cliente para empresa de telecomunicaciones</p>
+                        <ul>
+                            <li>Diagnóstico y resolución de incidencias técnicas por vía telefónica y digital.</li>
+                            <li>Soporte y configuración de servicios hogar y móviles: fibra óptica, telefonía fija y móvil, internet inalámbrico, app de TV y roaming, entre otros.</li>
+                            <li>Cumplimiento de las métricas de desempeño del puesto.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="exp revelar">
+                    <div class="exp-fecha">Dic 2021 — Ene 2025</div>
+                    <div class="exp-cuerpo">
+                        <h3>Arte y Sabor</h3>
+                        <ul>
+                            <li>Atención al público y gestión de pedidos.</li>
+                            <li>Administración de stock y control de insumos.</li>
+                            <li>Gestión de redes sociales para promoción y comunicación con clientes.</li>
+                            <li>Elaboración y control de productos.</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="exp revelar">
+                    <div class="exp-fecha">Jun 2021 — Dic 2021</div>
+                    <div class="exp-cuerpo">
+                        <h3>Innovapro Consultora</h3>
+                        <p class="exp-contexto">Trabajo temporario</p>
+                        <ul>
+                            <li>Relevamiento de procesos internos.</li>
+                            <li>Pruebas funcionales manuales para verificar el correcto funcionamiento de los procesos.</li>
+                            <li>Confección de instructivos y documentación para los usuarios finales.</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
         </section>
 
         <!-- HABILIDADES -->
         <section class="seccion" id="habilidades">
-            <p class="etiqueta revelar">02 — Habilidades y tecnologías</p>
+            <p class="etiqueta revelar">03 — Habilidades</p>
 
             <div class="habilidades-grid">
                 <article class="bloque revelar">
+                    <h3>Análisis funcional</h3>
+                    <ul class="lista">
+                        <li>Relevamiento y especificación de requerimientos</li>
+                        <li>Identificación y descripción de casos de uso</li>
+                        <li>Diagramas de clases (UML)</li>
+                        <li>Modelado de procesos de negocio</li>
+                        <li>Documentación funcional e instructivos</li>
+                        <li>Pruebas funcionales manuales</li>
+                    </ul>
+                </article>
+                <article class="bloque revelar">
                     <h3>Desarrollo</h3>
-                    <p>Durante mi formación trabajé con Python, HTML, CSS, GitHub, bases de datos y desarrollo web con Django.</p>
+                    <ul class="lista">
+                        <li>Python · Django</li>
+                        <li>HTML · CSS</li>
+                        <li>PostgreSQL (Supabase)</li>
+                        <li>Git · GitHub · Render</li>
+                        <li>Google Apps Script y Google Sheets</li>
+                    </ul>
                 </article>
                 <article class="bloque revelar">
-                    <h3>Proyecto final</h3>
-                    <p>Sitio web en Django: relevamiento de requerimientos con un cliente real, análisis y diseño del sistema, modelado de la base de datos y desarrollo completo de la plataforma.</p>
+                    <h3>Herramientas</h3>
+                    <ul class="lista">
+                        <li>Microsoft Office</li>
+                        <li>Google Workspace</li>
+                        <li>Adobe Photoshop</li>
+                    </ul>
                 </article>
                 <article class="bloque revelar">
-                    <h3>Testing</h3>
-                    <p>Experiencia temporal evaluando el cumplimiento de requerimientos y elaborando instructivos de uso para los usuarios finales.</p>
-                </article>
-                <article class="bloque revelar">
-                    <h3>Atención y gestión</h3>
-                    <p>Atención al público, gestión de stock y administración de redes sociales: comunicación y organización.</p>
+                    <h3>Idiomas</h3>
+                    <ul class="lista">
+                        <li><strong>Castellano:</strong> nativo</li>
+                        <li><strong>Inglés:</strong> lectura y comprensión de textos técnicos</li>
+                    </ul>
                 </article>
             </div>
 
             <ul class="tech-grid revelar">
                 <li><i class="devicon-python-plain"></i><span>Python</span></li>
                 <li><i class="devicon-django-plain"></i><span>Django</span></li>
+                <li><i class="devicon-postgresql-plain"></i><span>PostgreSQL</span></li>
                 <li><i class="devicon-html5-plain"></i><span>HTML</span></li>
                 <li><i class="devicon-css3-plain"></i><span>CSS</span></li>
+                <li><i class="devicon-git-plain"></i><span>Git</span></li>
                 <li><i class="devicon-github-original"></i><span>GitHub</span></li>
+                <li><i class="devicon-google-plain"></i><span>Apps Script</span></li>
                 <li><i class="devicon-photoshop-plain"></i><span>Photoshop</span></li>
-                <li><i class="devicon-google-plain"></i><span>Workspace</span></li>
                 <li><i class="devicon-windows8-original"></i><span>Office</span></li>
             </ul>
         </section>
 
         <!-- FORMACIÓN -->
         <section class="seccion" id="formacion">
-            <p class="etiqueta revelar">03 — Formación académica</p>
+            <p class="etiqueta revelar">04 — Formación académica</p>
             <div class="estudios">
                 <article class="estudio revelar">
-                    <span class="anio">2025 — en curso</span>
+                    <span class="anio">En curso · 3.er año en 2027</span>
                     <h3>Ingeniería en Sistemas de Información</h3>
                     <p>Universidad Tecnológica Nacional</p>
                 </article>
                 <article class="estudio revelar">
-                    <span class="anio">2021 — 2024</span>
+                    <span class="anio">Completo</span>
                     <h3>Técnico Superior en Desarrollo de Software</h3>
-                    <p>Instituto Carena</p>
+                    <p>Instituto Superior Dr. Carlos María Carena</p>
                 </article>
                 <article class="estudio revelar">
-                    <span class="anio">2014 — 2019</span>
-                    <h3>Bachiller en Economía y Administración</h3>
-                    <p>Tránsito de María</p>
+                    <span class="anio">Nivel medio completo</span>
+                    <h3>Bachiller en Economía y Gestión de las Organizaciones</h3>
+                    <p>Instituto Tránsito de María · Especialidad: Gestión Administrativa</p>
                 </article>
             </div>
         </section>
@@ -144,9 +210,9 @@
         <!-- LABORATORIO -->
         <section class="seccion" id="laboratorio">
             <div class="lab-encabezado">
-                <p class="etiqueta revelar">04 — Laboratorio</p>
+                <p class="etiqueta revelar">05 — Laboratorio</p>
                 <h2 class="revelar"><span class="sans">Proyectos</span> <span class="brush">propios</span></h2>
-                <p class="lab-intro revelar">Cosas que construí para aprender, estudiar o jugar con amigos.</p>
+                <p class="lab-intro revelar">Proyectos personales para estudiar o para usar con amigos.</p>
             </div>
             <div class="proyectos" id="lista-proyectos">
                 <noscript><p>Activá JavaScript para ver los proyectos.</p></noscript>
@@ -155,7 +221,7 @@
 
         <!-- CONTACTO -->
         <section class="seccion contacto" id="contacto">
-            <p class="etiqueta revelar">05 — Contacto</p>
+            <p class="etiqueta revelar">06 — Contacto</p>
             <h2 class="revelar"><span class="sans">Hablemos</span> <span class="brush">ya</span></h2>
             <div class="contacto-links revelar">
                 <a href="mailto:agusccharras@gmail.com" class="link-grande">agusccharras@gmail.com <span>↗</span></a>
@@ -166,7 +232,7 @@
     </main>
 
     <footer>
-        <p>© <span id="anio"></span> Agustín Charras</p>
+        <p>© <span id="anio"></span> Claudio Agustín Charras</p>
         <a href="#inicio">Volver arriba ↑</a>
     </footer>
 

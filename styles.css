@@ -250,29 +250,8 @@ img { display: block; max-width: 100%; }
     object-fit: cover;
     transition: opacity 0.6s ease, transform 0.8s cubic-bezier(.2, .7, .2, 1);
 }
-.foto-real { filter: grayscale(1); opacity: 0; }
-.card-foto:hover .foto-real { opacity: 1; }
-.card-foto:hover .foto-termica { opacity: 0; }
 .card-foto:hover img { transform: scale(1.04); }
 
-.card-overlay {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    padding-bottom: 14%;
-    color: #fff;
-    pointer-events: none;
-    transform: translateZ(40px);
-    mix-blend-mode: normal;
-}
-.card-overlay .sans { font-size: clamp(56px, 8vw, 104px); }
-.card-overlay .brush {
-    font-size: clamp(64px, 9vw, 120px);
-    transform: rotate(-6deg) translateY(-6px);
-    text-shadow: 0 0 1px #fff;
-}
 
 .card-foto figcaption { padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
 .card-foto figcaption strong { font-size: 17px; font-weight: 700; }
@@ -339,6 +318,49 @@ img { display: block; max-width: 100%; }
     color: transparent;
 }
 
+.declaracion-sub {
+    margin-top: 24px;
+    max-width: 760px;
+    font-size: 19px;
+    color: var(--texto-suave);
+}
+
+/* Experiencia */
+.experiencia { list-style: none; border-top: 1px solid var(--linea); }
+.exp {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 32px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--linea);
+}
+.exp-fecha {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--amarillo);
+    padding-top: 4px;
+}
+.exp h3 { font-size: 22px; letter-spacing: -0.02em; line-height: 1.3; }
+.exp h3 span { color: var(--texto-suave); font-weight: 500; }
+.exp-contexto { color: var(--texto-suave); font-size: 15px; margin-top: 2px; }
+.exp ul, .lista { list-style: none; margin-top: 12px; display: grid; gap: 6px; }
+.exp li, .lista li {
+    position: relative;
+    padding-left: 20px;
+    color: var(--texto-suave);
+}
+.exp li::before, .lista li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.65em;
+    width: 8px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--termico);
+}
+.lista strong { color: var(--texto); font-weight: 600; }
+
 /* Habilidades */
 .habilidades-grid {
     display: grid;
@@ -376,7 +398,7 @@ img { display: block; max-width: 100%; }
 .tech-grid {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 12px;
 }
 .tech-grid li {
@@ -622,7 +644,7 @@ footer a:hover { color: var(--texto); }
 @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; padding-top: 120px; min-height: auto; gap: 40px; }
     .card-foto { max-width: 440px; }
-    .tech-grid { grid-template-columns: repeat(4, 1fr); }
+    .tech-grid { grid-template-columns: repeat(5, 1fr); }
     .estudios { grid-template-columns: 1fr; }
     .proyectos { grid-template-columns: 1fr; }
 }
@@ -630,6 +652,8 @@ footer a:hover { color: var(--texto); }
 @media (max-width: 640px) {
     .nav ul li:not(:last-child) { display: none; }
     .habilidades-grid { grid-template-columns: 1fr; }
+    .tech-grid { grid-template-columns: repeat(3, 1fr); }
+    .exp { grid-template-columns: 1fr; gap: 8px; }
     .seccion { padding-top: 80px; }
     .marquesina span { font-size: 24px; }
     footer { flex-direction: column; gap: 8px; }
